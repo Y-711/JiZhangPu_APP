@@ -142,6 +142,13 @@ export function registerIpcHandlers(): void {
   })
 
   ipcMain.handle('categories:update', (_event, id: number, updates: any) => {
+    // Protect system defaults from modification
+    const cat = db.prepare('SELECT is_default FROM categories WHERE id = ?').get(id) as any
+    if (!cat) return null
+    if (cat.is_default === 1) {
+      throw new Error('系统预设分类不可修改')
+    }
+
     const fields: string[] = []
     const params: any[] = []
 
