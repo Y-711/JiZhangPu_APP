@@ -1,9 +1,9 @@
 {
-  "name": "damie-tracker",
+  "name": "tracker",
   "version": "1.0.0",
-  "description": "大咩记账 - 简洁美观的跨平台桌面记账应用",
+  "description": "记账APP - 简洁美观的跨平台桌面记账应用",
   "main": "./out/main/index.js",
-  "author": "大咩记账",
+  "author": "记账APP",
   "license": "MIT",
   "scripts": {
     "dev": "electron-vite dev",

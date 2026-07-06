@@ -10,7 +10,7 @@
     >
       <div class="logo">
         <span class="logo-icon">🐑</span>
-        <span class="logo-text">大咩记账</span>
+        <span class="logo-text">记账APP</span>
       </div>
       <el-menu-item index="/add">
         <span class="menu-icon">📝</span>
@@ -27,6 +27,10 @@
       <el-menu-item index="/categories">
         <span class="menu-icon">📂</span>
         <span>分类</span>
+      </el-menu-item>
+      <el-menu-item index="/snake">
+        <span class="menu-icon">🐍</span>
+        <span>贪吃蛇</span>
       </el-menu-item>
       <el-menu-item index="/settings">
         <span class="menu-icon">⚙️</span>

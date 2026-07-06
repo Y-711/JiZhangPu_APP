@@ -28,6 +28,11 @@ const router = createRouter({
       component: () => import('../pages/Categories.vue')
     },
     {
+      path: '/snake',
+      name: 'snake',
+      component: () => import('../pages/SnakeGame.vue')
+    },
+    {
       path: '/settings',
       name: 'settings',
       component: () => import('../pages/Settings.vue')

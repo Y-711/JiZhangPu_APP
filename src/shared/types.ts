@@ -1,4 +1,4 @@
-// Shared TypeScript types for 大咩记账
+// Shared TypeScript types for the bookkeeping app
 
 /** 支付方式 */
 export type PaymentMethod = '微信支付' | '支付宝' | '银行卡' | '现金' | '其他'

@@ -1,5 +1,5 @@
-先git存档
-再compact压缩
+先git存档，gitee 也存档
+，再compact压缩
 
 /memory     Project  C:\Users\84772\.claude\projects\<项目名>\memory\  （Claude的私人笔记，不进git）
             User     C:\Users\84772\.claude\memory\                   （全局笔记，所有项目共享）
@@ -8,3 +8,6 @@
                     User     C:\Users\84772\.claude\CLAUDE.md  （全局说明书，所有项目生效）
 
 memory ≠ CLAUDE.md，两个完全不同的东西！
+
+🏠 Gitee	origin	HTTPS	SSH 端口 22 被墙，换 HTTPS 才通
+🌍 GitHub	github	SSH	HTTPS 直连超时，走 ssh.github.com:443 才通

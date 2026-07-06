@@ -1,7 +1,23 @@
 {
   "permissions": {
     "allow": [
-      "Bash(npm view *)"
+      "Bash(npm view *)",
+      "Bash(git config *)",
+      "Bash(ssh -T git@gitee.com -o StrictHostKeyChecking=accept-new)",
+      "Bash(git remote *)",
+      "Bash(git push *)",
+      "Bash(ssh -T -p 443 git@gitee.com -o StrictHostKeyChecking=accept-new -o ConnectTimeout=15)",
+      "Bash(git commit *)",
+      "Bash(\"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\" auth status)",
+      "Bash(\"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\" repo create bookkeeping-app --private --source=. --remote=github --push)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}, time %{time_total}s\" https://github.com --connect-timeout 15)",
+      "Bash(git switch *)",
+      "Read(//c/Users/84772/.claude/**)",
+      "Bash(git diff *)",
+      "Bash(git show *)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\84772\\.ssh"
     ]
   }
 }

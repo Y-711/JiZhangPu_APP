@@ -273,7 +273,7 @@ export function registerIpcHandlers(): void {
 
     // Show save dialog
     const now = new Date()
-    const defaultName = `大咩记账_导出_${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}.csv`
+    const defaultName = `记账APP_导出_${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}.csv`
     const win = BrowserWindow.getFocusedWindow()
     const result = await dialog.showSaveDialog(win!, {
       title: '导出 CSV',

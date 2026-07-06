@@ -11,7 +11,7 @@ function createWindow(): void {
     height: 700,
     minWidth: 900,
     minHeight: 650,
-    title: '大咩记账',
+    title: '记账APP',
     show: false,
     webPreferences: {
       preload: join(__dirname, '../preload/index.js'),

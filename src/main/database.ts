@@ -12,7 +12,7 @@ export function getDatabase(): Database.Database {
 }
 
 export function initDatabase(): void {
-  const dbPath = join(app.getPath('userData'), 'damie-tracker.db')
+  const dbPath = join(app.getPath('userData'), 'tracker.db')
   db = new Database(dbPath)
 
   // Enable WAL mode for better performance

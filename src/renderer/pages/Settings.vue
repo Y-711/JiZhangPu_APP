@@ -24,7 +24,7 @@
         <span class="card-title">ℹ️ 关于</span>
       </template>
       <div class="about">
-        <p class="about-name">🐑 大咩记账 v1.0.0</p>
+        <p class="about-name">记账APP v1.0.0</p>
         <p class="about-sub">简洁美观的跨平台桌面记账应用</p>
         <el-divider />
         <p class="about-sub">技术栈: Electron + Vue 3 + Element Plus + ECharts + SQLite</p>
